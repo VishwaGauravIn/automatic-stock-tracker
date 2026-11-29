@@ -1,9 +1,9 @@
 {
-  "added": [
+  "added": [],
+  "removed": [
     {
       "name": "HBL Engineering",
       "price": 758
     }
-  ],
-  "removed": []
+  ]
 }
