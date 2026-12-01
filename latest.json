@@ -8,24 +8,28 @@
     "price": 3
   },
   {
+    "name": "Frontier Springs",
+    "price": 1
+  },
+  {
     "name": "D.P. Abhushan",
     "price": 1
   },
   {
     "name": "Solar Industries",
-    "price": 19
+    "price": 20
   },
   {
     "name": "Gokul Agro",
-    "price": 204
+    "price": 203
   },
   {
     "name": "TD Power Systems",
-    "price": 618
+    "price": 677
   },
   {
     "name": "Prec. Wires (I)",
-    "price": 397
+    "price": 384
   },
   {
     "name": "Apar Inds.",
@@ -33,11 +37,11 @@
   },
   {
     "name": "Banco Products",
-    "price": 688
+    "price": 701
   },
   {
     "name": "Raghav Product.",
-    "price": 1
+    "price": 2
   },
   {
     "name": "Macpower CNC",
@@ -53,6 +57,6 @@
   },
   {
     "name": "Knowledge Marine",
-    "price": 691
+    "price": 711
   }
 ]

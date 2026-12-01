@@ -1,9 +1,9 @@
 {
-  "added": [],
-  "removed": [
+  "added": [
     {
-      "name": "HBL Engineering",
-      "price": 758
+      "name": "Frontier Springs",
+      "price": 1
     }
-  ]
+  ],
+  "removed": []
 }
