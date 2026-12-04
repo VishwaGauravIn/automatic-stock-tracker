@@ -1,9 +1,14 @@
 {
   "added": [
     {
-      "name": "Frontier Springs",
-      "price": 1
+      "name": "Tips Music",
+      "price": 810
     }
   ],
-  "removed": []
+  "removed": [
+    {
+      "name": "Raghav Product.",
+      "price": 2
+    }
+  ]
 }
