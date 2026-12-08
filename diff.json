@@ -1,14 +1,9 @@
 {
   "added": [
     {
-      "name": "Tips Music",
-      "price": 810
+      "name": "AGI Infra",
+      "price": 354
     }
   ],
-  "removed": [
-    {
-      "name": "Raghav Product.",
-      "price": 2
-    }
-  ]
+  "removed": []
 }
