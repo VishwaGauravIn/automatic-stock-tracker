@@ -1,9 +1,5 @@
 [
   {
-    "name": "Tips Music",
-    "price": 798
-  },
-  {
     "name": "GE Vernova T&amp;D",
     "price": 4
   },
@@ -17,7 +13,7 @@
   },
   {
     "name": "D.P. Abhushan",
-    "price": 1
+    "price": 2
   },
   {
     "name": "Solar Industries",
@@ -25,15 +21,15 @@
   },
   {
     "name": "Gokul Agro",
-    "price": 202
+    "price": 201
   },
   {
     "name": "TD Power Systems",
-    "price": 687
+    "price": 661
   },
   {
     "name": "Prec. Wires (I)",
-    "price": 402
+    "price": 401
   },
   {
     "name": "Apar Inds.",
@@ -41,7 +37,7 @@
   },
   {
     "name": "Banco Products",
-    "price": 700
+    "price": 696
   },
   {
     "name": "Macpower CNC",
@@ -53,7 +49,7 @@
   },
   {
     "name": "AGI Infra",
-    "price": 354
+    "price": 347
   },
   {
     "name": "Network People",
@@ -61,6 +57,6 @@
   },
   {
     "name": "Knowledge Marine",
-    "price": 724
+    "price": 707
   }
 ]
