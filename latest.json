@@ -8,6 +8,10 @@
     "price": 4
   },
   {
+    "name": "Anand Rathi Wea.",
+    "price": 2
+  },
+  {
     "name": "Frontier Springs",
     "price": 1
   },
@@ -21,23 +25,23 @@
   },
   {
     "name": "Gokul Agro",
-    "price": 201
+    "price": 199
   },
   {
     "name": "TD Power Systems",
-    "price": 661
+    "price": 654
   },
   {
     "name": "Prec. Wires (I)",
-    "price": 401
+    "price": 393
   },
   {
     "name": "Apar Inds.",
-    "price": 15
+    "price": 14
   },
   {
     "name": "Banco Products",
-    "price": 696
+    "price": 798
   },
   {
     "name": "Macpower CNC",
@@ -49,7 +53,7 @@
   },
   {
     "name": "AGI Infra",
-    "price": 347
+    "price": 351
   },
   {
     "name": "Network People",
@@ -57,6 +61,6 @@
   },
   {
     "name": "Knowledge Marine",
-    "price": 707
+    "price": 708
   }
 ]
