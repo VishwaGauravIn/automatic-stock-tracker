@@ -5,7 +5,7 @@
   },
   {
     "name": "Multi Comm. Exc.",
-    "price": 3
+    "price": 4
   },
   {
     "name": "Anand Rathi Wea.",
@@ -17,31 +17,27 @@
   },
   {
     "name": "D.P. Abhushan",
-    "price": 2
+    "price": 1
   },
   {
     "name": "Solar Industries",
     "price": 19
   },
   {
-    "name": "Gokul Agro",
-    "price": 191
-  },
-  {
     "name": "TD Power Systems",
-    "price": 615
+    "price": 628
   },
   {
     "name": "Prec. Wires (I)",
-    "price": 384
+    "price": 381
   },
   {
     "name": "Apar Inds.",
-    "price": 14
+    "price": 16
   },
   {
     "name": "Banco Products",
-    "price": 735
+    "price": 723
   },
   {
     "name": "Raghav Product.",
@@ -57,7 +53,7 @@
   },
   {
     "name": "AGI Infra",
-    "price": 395
+    "price": 379
   },
   {
     "name": "Network People",
@@ -65,6 +61,6 @@
   },
   {
     "name": "Knowledge Marine",
-    "price": 688
+    "price": 711
   }
 ]

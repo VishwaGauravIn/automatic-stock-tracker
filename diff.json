@@ -1,9 +1,9 @@
 {
-  "added": [
+  "added": [],
+  "removed": [
     {
-      "name": "Raghav Product.",
-      "price": 1
+      "name": "Gokul Agro",
+      "price": 191
     }
-  ],
-  "removed": []
+  ]
 }
