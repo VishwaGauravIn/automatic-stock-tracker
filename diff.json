@@ -2,8 +2,12 @@
   "added": [],
   "removed": [
     {
-      "name": "Lloyds Metals",
+      "name": "Raghav Product.",
       "price": 1
+    },
+    {
+      "name": "AGI Infra",
+      "price": 383
     }
   ]
 }
