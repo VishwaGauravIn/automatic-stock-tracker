@@ -1,5 +1,9 @@
 [
   {
+    "name": "Tips Music",
+    "price": 774
+  },
+  {
     "name": "GE Vernova T&amp;D",
     "price": 4
   },
@@ -17,7 +21,7 @@
   },
   {
     "name": "D.P. Abhushan",
-    "price": 1
+    "price": 2
   },
   {
     "name": "Solar Industries",
@@ -25,7 +29,7 @@
   },
   {
     "name": "TD Power Systems",
-    "price": 636
+    "price": 622
   },
   {
     "name": "Prec. Wires (I)",
@@ -37,7 +41,7 @@
   },
   {
     "name": "Banco Products",
-    "price": 695
+    "price": 687
   },
   {
     "name": "Macpower CNC",
@@ -49,6 +53,6 @@
   },
   {
     "name": "Knowledge Marine",
-    "price": 752
+    "price": 760
   }
 ]
