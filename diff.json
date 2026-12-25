@@ -1,9 +1,9 @@
 {
-  "added": [
+  "added": [],
+  "removed": [
     {
-      "name": "Tips Music",
-      "price": 774
+      "name": "Banco Products",
+      "price": 687
     }
-  ],
-  "removed": []
+  ]
 }

@@ -1,7 +1,7 @@
 [
   {
     "name": "Tips Music",
-    "price": 774
+    "price": 775
   },
   {
     "name": "GE Vernova T&amp;D",
@@ -33,15 +33,11 @@
   },
   {
     "name": "Prec. Wires (I)",
-    "price": 368
+    "price": 370
   },
   {
     "name": "Apar Inds.",
-    "price": 15
-  },
-  {
-    "name": "Banco Products",
-    "price": 687
+    "price": 14
   },
   {
     "name": "Macpower CNC",
@@ -53,6 +49,6 @@
   },
   {
     "name": "Knowledge Marine",
-    "price": 760
+    "price": 762
   }
 ]
