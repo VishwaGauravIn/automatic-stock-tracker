@@ -1,11 +1,7 @@
 [
   {
     "name": "Tips Music",
-    "price": 772
-  },
-  {
-    "name": "GE Vernova T&amp;D",
-    "price": 4
+    "price": 757
   },
   {
     "name": "Multi Comm. Exc.",
@@ -16,31 +12,31 @@
     "price": 2
   },
   {
-    "name": "Frontier Springs",
-    "price": 1
-  },
-  {
     "name": "D.P. Abhushan",
     "price": 2
   },
   {
     "name": "Solar Industries",
-    "price": 19
+    "price": 20
   },
   {
-    "name": "TD Power Systems",
-    "price": 614
+    "name": "Vikram Thermo",
+    "price": 330
   },
   {
     "name": "Apar Inds.",
-    "price": 14
+    "price": 13
   },
   {
     "name": "Macpower CNC",
     "price": 2
   },
   {
+    "name": "Kwality Pharma",
+    "price": 3
+  },
+  {
     "name": "Knowledge Marine",
-    "price": 742
+    "price": 710
   }
 ]
