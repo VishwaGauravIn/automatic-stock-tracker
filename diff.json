@@ -1,26 +1,26 @@
 {
   "added": [
     {
+      "name": "Frontier Springs",
+      "price": 1
+    },
+    {
+      "name": "Prec. Wires (I)",
+      "price": 375
+    }
+  ],
+  "removed": [
+    {
+      "name": "Tips Music",
+      "price": 757
+    },
+    {
       "name": "Vikram Thermo",
       "price": 330
     },
     {
       "name": "Kwality Pharma",
       "price": 3
-    }
-  ],
-  "removed": [
-    {
-      "name": "GE Vernova T&amp;D",
-      "price": 4
-    },
-    {
-      "name": "Frontier Springs",
-      "price": 1
-    },
-    {
-      "name": "TD Power Systems",
-      "price": 614
     }
   ]
 }
