@@ -1,26 +1,13 @@
 {
   "added": [
     {
-      "name": "Frontier Springs",
-      "price": 1
-    },
-    {
-      "name": "Prec. Wires (I)",
-      "price": 375
-    }
-  ],
-  "removed": [
-    {
       "name": "Tips Music",
-      "price": 757
+      "price": 764
     },
     {
       "name": "Vikram Thermo",
-      "price": 330
-    },
-    {
-      "name": "Kwality Pharma",
-      "price": 3
+      "price": 333
     }
-  ]
+  ],
+  "removed": []
 }
